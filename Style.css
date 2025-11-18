@@ -1,0 +1,41 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: rgba(239, 247, 248, 0.973);
+
+}
+.game{
+    text-align: center;
+    font-size: 1.5rem;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    
+}
+.container {
+    text-align: center;
+    padding: 20px;
+    border: 10px solid #092a83;
+    border-radius: 10px;
+    background-color: white;
+}
+
+
+p {
+    text-align: center;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 2px;
+    background-color: whitesmoke;
+}
+
+button{
+
+    padding: 10px 20px;
+    font-size: 1em;
+    margin: 5px;
+    display:flexbox;
+    cursor: pointer;
+}
